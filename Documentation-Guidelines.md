@@ -7,7 +7,7 @@ The same is true for variables. (Even if this means longer names)
 If, in some cases, it is not possible to name your function concisely, the function should be commented with a block comment like this:
 <br>
 ```dart
-/// Adds to integers [a] and [b] and returns their sum
+/// Adds two integers [a] and [b] and returns their sum
 int add(int a, int b) {
  return a + b;
 }
