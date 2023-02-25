@@ -57,7 +57,7 @@ The missing language-tags will now be added to the other files.
 keys will be marked as changed!
 
 
-# Use the script in your preferred IDE
+# One-Click-Translate function for your preferred IDE
 
 ## VS Code (Smart option)
 
