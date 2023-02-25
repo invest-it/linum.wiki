@@ -57,7 +57,9 @@ The missing language-tags will now be added to the other files.
 keys will be marked as changed!
 
 
-# VS Code (Smart option)
+# Use the script in your preferred IDE
+
+## VS Code (Smart option)
 
 To launch the script with one click add following lines to your <code>launch.json</code> (via _Run -> Add Configuration_): 
 
@@ -85,7 +87,7 @@ To launch the script with one click add following lines to your <code>launch.jso
 ```
 
 
-Android Studio (option if VSCode is too cool for you)
+## Android Studio (option if VSCode is too cool for you)
 
 Add new Configuration via _Run -> Edit Configurations... -> + -> Shell Script_
 Select _Script text_ as execution mode and add <code>dart run bin/translation_script.dart -d ../lang -b base.json -c de-DE.json</code> <br>
