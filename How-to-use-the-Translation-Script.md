@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 Add the following to your pubspec.yaml under the **dev_dependencies**
 ```yaml
@@ -39,7 +39,7 @@ If you don't have an <code>auth_key</code> create an DeepL-Account first:
 <br>
 <br>
 
-
+## Configuration
 ### Supported json syntax guide
 
 Add a new tag to the specified base language file (file to be translated) like this: <br>
@@ -60,6 +60,7 @@ To specify that a given tag should not be overwritten in some output files, use 
 ```
 At the time being, it is not possible to disable overwrite for multiple languages
 
+## The tools
 ### Using the translator
 
 Run the translator with the following command <br>
