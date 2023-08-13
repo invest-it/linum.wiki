@@ -5,7 +5,7 @@ To be able to access the delegate, it is stored via the Get-Dependency managemen
 
 ## Usage
 ### Accessing the delegate-instance
-To access the delegate further down the tree use `Get.find<MainRouterDelegate>()` or the function `getRouterDelegate()`.
+To access the delegate further down the tree use `context.getMainRouterDelegate()`.
 
 ### Define a new route
 Routes used within the delegate must be part of the `MainRoute` enumeration in the `main_routes.dart` file.
@@ -15,13 +15,13 @@ The builder needs to return a MaterialPage.
 For examples see the routes already configured in `main_routes.dart`.
 
 ### Pushing and popping routes
-To push a route simply call `getRouterDelegate().pushRoute(route)`, where route is a value of the enum type `MainRoutes`.
+To push a route simply call `context.getMainRouterDelegate().pushRoute(route)`, where route is a value of the enum type `MainRoutes`.
 A pushed route lands on top of the route-stack.
 
 If you simply want to replace the top-most route of the stack with another route, 
-call `getRouterDelegate().replaceRoute(route)`.
+call `context.getMainRouterDelegate().replaceRoute(route)`.
 
-To remove a route from the route-stack, call `getRouterDelegate().popRoute()`
+To remove a route from the route-stack, call `context.getMainRouterDelegate().popRoute()`
 
 ## Action Dialogs
 Action Dialogs live in the root-router of the application.
