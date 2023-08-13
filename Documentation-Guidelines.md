@@ -30,12 +30,4 @@ If you leave something off for another day, found a bug, that you will not fix i
 // TODO: @Otis Did I miss something?
 ```
 
-## File headers
-When creating a new file please use this template at the start of the file:
-```dart
-//  Short description of the files content.
-//
-//  Author: [AUTHOR]
-//  Co-Author: [AUTHOR/S | n/a]
-//  (Refactored by [NAME])
-```
+
