@@ -1,3 +1,4 @@
+# THIS REALLY NEEDS A REWORK
 ## Common Code
 All code should always be written in a way, that the purpose of the code is revealed on first sight.
 This means that for example that the purpose of a defined function should be entirely clear after just reading its name,
