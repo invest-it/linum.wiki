@@ -29,3 +29,13 @@ They also bundle database, cache and webapi calls behind one API
 View Models store the state of a view and provide functionalities that can be used directly from the UI.
 They can interact directly with the UI.
 
+
+
+# Helpers & Widgets
+
+## actionDialog
+A full-screen info message popup demanding a user choice (i.e., containing a choice tree) or otherwise interacting with the user (e.g. "Are you sure you want to do that? --> Yes | No | Abort"). The actionDialog can hold as many actions as needed and, by default, blocks any further interaction with the underlying screen, demanding the user's attention
+
+
+## alertDialog
+A full-screen warning/info message popup without a choice tree (e.g. "Sorry, can't log you in. --> OK"). The alertDialog blocks, by default, any further interaction with the underlying screen, grabbing the user's attention immediately.
