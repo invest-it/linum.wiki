@@ -25,15 +25,23 @@ There are two use cases when using dotenv: Either you are setting up your dotenv
 
 ## Setup
 
+### IMPORTANT
+
+**NEVER PUSH `.env` OR `.env.me` OR ADD IT TO VERSION CONTROL!!!**
+`.env` contains secret keys, it being untracked is the very reason why we use dotenv in the first place. So it should be an absolute no-brainer that it does not belong in our repo.
+`.env.key` is your personal auth key used to decrypt the contents of `.env`, thus it is for your eyes only, too.
+
+### First-Time Setup (Login)
+
 Follow these steps if you are setting up dotenv for the first time:
 
-- [ ] Connect to our project env vault. Replace `[VAULT_CODE]` with our team vault code, which you will find on Slack and on Bitwarden.
+- [ ] Log into dotenv with the authentication provided by our team. You can do this via the following command:
 
 ```bash
-$ npx dotenv-vault@latest new [VAULT_CODE]
+$ npx dotenv-vault@latest login
 ```
 
-That's it. Commit .env.vault safely to code. You (and your team) can securely push and pull .env file changes.
+This assumes that a file called `env.vault` is in your directory. That file contains the non-confidential key for the vault where our configs are stored. If it doesn't exist yet, please contact @NightmindOfficial to clarify the issue.
 
 Then you can continue your login (see guide [here](https://www.dotenv.org/docs/tutorials/sync.html)).
 
