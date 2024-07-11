@@ -2,6 +2,8 @@
 
 You can find great resources for this topic on YouTube. I especially recommend watching the following videos:
 
+[![Video 1](https://img.youtube.com/vi/LheeJPkdCu8/0.jpg)](https://www.youtube.com/watch?v=LheeJPkdCu8) [![Video 2](https://img.youtube.com/vi/_HedItVFr5M/0.jpg)](https://www.youtube.com/watch?v=_HedItVFr5M) 
+
 
 # Labels
 
