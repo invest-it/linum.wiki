@@ -13,7 +13,7 @@ As template for transactions they can store similar data, like categories or not
 # Structural
 ## Providers
 Providers (from the provider package) provide certain services, viewmodels and other classes to the rest of the application.
-**A service is not a provider.** A service can be provided by an provider.
+**A service is not a provider.** A service can be provided by a provider.
 
 ## Services
 Services bundle internal application functionalities - for example creating a user account or authenticating a user.
