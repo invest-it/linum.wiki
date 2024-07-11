@@ -16,3 +16,8 @@ As a complete beginner, I would recommend working your way through the entire wi
 
 [Navigation System](https://github.com/invest-it/linum/wiki/Navigation-System) - Helps you understand how the app employs Router and Delegates to navigate through different screens.
 
+# How you can contribute
+
+So you are not a part of our dev team yet, but love the project and would like to offer us a hand? Wonderful!
+
+Linum is an app development project by a German non-profit initiative called "Invest it!", a collective of young people aiming to improve the accessibility to free, unbiased and high-quality financial education for the youth. We are always on the lookout for new members, so if you're interested, feel free to drop us a line at [tribe@investit-academy.de](mailto:tribe@investit-academy.de). You can also find out more about us on our website, <https://investit-academy.de>.
