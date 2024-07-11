@@ -27,7 +27,7 @@ There are two use cases when using dotenv: Either you are setting up your dotenv
 
 Follow these steps if you are setting up dotenv for the first time:
 
-- [ ] Connect to our project env vault. Replace [VAULT_CODE]` with our team vault code, which you will find on Slack and on Bitwarden.
+- [ ] Connect to our project env vault. Replace `[VAULT_CODE]` with our team vault code, which you will find on Slack and on Bitwarden.
 
 ```bash
 $ npx dotenv-vault@latest new [VAULT_CODE]
