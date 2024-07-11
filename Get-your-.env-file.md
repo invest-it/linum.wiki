@@ -35,6 +35,8 @@ $ npx dotenv-vault@latest new [VAULT_CODE]
 
 That's it. Commit .env.vault safely to code. You (and your team) can securely push and pull .env file changes.
 
+Then you can continue your login (see guide [here](https://www.dotenv.org/docs/tutorials/sync.html)).
+
 ## Usage
 
 [Push](https://www.dotenv.org/docs/dotenv-vault/push) and [Pull](https://www.dotenv.org/docs/dotenv-vault/pull) changes to our.env file:
