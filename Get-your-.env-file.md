@@ -29,7 +29,9 @@ Follow these steps if you are setting up dotenv for the first time:
 
 - [ ] Connect to our project env vault. Replace [VAULT_CODE]` with our team vault code, which you will find on Slack and on Bitwarden.
 
-`$ npx dotenv-vault@latest new [VAULT_CODE]`
+```shell
+$ npx dotenv-vault@latest new [VAULT_CODE]
+```
 
 That's it. Commit .env.vault safely to code. You (and your team) can securely push and pull .env file changes.
 
@@ -37,6 +39,8 @@ That's it. Commit .env.vault safely to code. You (and your team) can securely pu
 
 [Push](https://www.dotenv.org/docs/dotenv-vault/push) and [Pull](https://www.dotenv.org/docs/dotenv-vault/pull) changes to our.env file:
 
-`$ npx dotenv-vault@latest push
-$ npx dotenv-vault@latest pull`
+```shell
+$ npx dotenv-vault@latest push
+$ npx dotenv-vault@latest pull
+```
 
