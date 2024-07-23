@@ -8,7 +8,11 @@ This page is continuously expanding, so if you feel that something has not been 
 
 ## I'm new, where do I start?
 
-As a complete beginner, I would recommend working your way through the entire wiki. But if you are in a hurry, these would be my top 3 picks:
+As a complete beginner, I would recommend working your way through the entire wiki. But if you are in a hurry, these would be my top picks:
+
+First, follow [this tutorial](https://docs.flutter.dev/get-started/install) to setup flutter on your machine.
+
+[Set up your Firebase Options](https://github.com/invest-it/linum/wiki/Set-up-Firebase-Connection) - Before you can do anything that involves fetching data from our cloud storage, you will have to set up the authentication to our development cloud environment on Firebase.
 
 [Get your .env file](https://github.com/invest-it/linum/wiki/Get-your-.env-file) - If you want to code with us, you will need to get our not-so-dirty little secrets on your local machine.
 
